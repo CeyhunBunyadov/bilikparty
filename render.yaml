@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: bilik-party
+    runtime: node
+    plan: free
+    buildCommand: node build.mjs
+    startCommand: node local.mjs
+    envVars:
+      - key: NODE_VERSION
+        value: 24.14.0

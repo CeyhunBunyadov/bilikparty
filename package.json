@@ -1,0 +1,1 @@
+{"name":"bilik-party","type":"module","private":true,"engines":{"node":"24.x"},"scripts":{"build":"node build.mjs","test":"node test.mjs && node party-test.mjs","start":"node local.mjs"}}
